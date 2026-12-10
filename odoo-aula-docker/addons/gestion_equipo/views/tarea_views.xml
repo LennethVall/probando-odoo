@@ -5,8 +5,10 @@
         <field name="arch" type="xml">
             <list>
                 <field name="name"/>
+                <field name="responsable_id"/>
                 <field name="prioridad"/>
                 <field name="fecha_limite"/>
+                <field name="dias_restantes"/>
                 <field name="horas_estimadas"/>
             </list>
         </field>
@@ -20,13 +22,31 @@
                 <sheet>
                     <group>
                         <field name="name"/>
+                        <field name="responsable_id"/>
                         <field name="prioridad"/>
                         <field name="fecha_limite"/>
+                        <field name="dias_restantes"/>
                         <field name="horas_estimadas"/>
+                        <field name="total_horas"/>
                     </group>
                     <group>
                         <field name="notas"/>
                     </group>
+                    <notebook>
+                        <page string="Etiquetas">
+                            <field name="etiqueta_ids" widget="many2many_tags"/>
+                        </page>
+                        <page string="Horas">
+                            <field name="horas_ids">
+                                <list editable="bottom">
+                                    <field name="fecha"/>
+                                    <field name="horas"/>
+                                    <field name="estado"/>
+                                    <field name="descripcion"/>
+                                </list>
+                            </field>
+                        </page>
+                    </notebook>
                 </sheet>
             </form>
         </field>
@@ -48,6 +68,9 @@
                     <filter name="group_by_prioridad"
                             string="Prioridad"
                             context="{'group_by': 'prioridad'}"/>
+                    <filter name="group_by_responsable"
+                            string="Responsable"
+                            context="{'group_by': 'responsable_id'}"/>
                 </group>
             </search>
         </field>
@@ -63,6 +86,7 @@
                         <strong><field name="name"/></strong>
                         <div><field name="prioridad"/></div>
                         <div><field name="fecha_limite"/></div>
+                        <div><field name="etiqueta_ids" widget="many2many_tags"/></div>
                     </t>
                 </templates>
             </kanban>

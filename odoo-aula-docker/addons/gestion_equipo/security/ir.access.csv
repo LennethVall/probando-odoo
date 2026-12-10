@@ -1,3 +1,4 @@
 id,name,model_id/id,group_id/id,operation,domain
 access_gestion_tarea_usuario,gestion.tarea usuario,model_gestion_tarea,base.group_user,crud,
 access_gestion_etiqueta_usuario,gestion.etiqueta usuario,model_gestion_etiqueta,base.group_user,crud,
+access_gestion_horas_usuario,gestion.horas usuario,model_gestion_horas,base.group_user,crud,

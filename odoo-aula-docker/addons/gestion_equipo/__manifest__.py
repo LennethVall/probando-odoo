@@ -9,6 +9,7 @@
         "views/tarea_views.xml",
         "views/menu.xml",
         "views/etiqueta_views.xml", 
+        "views/horas_views.xml",
     ],
     "demo": [
         "demo/demo.xml"

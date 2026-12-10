@@ -13,6 +13,7 @@
         <!-- 3 tareas -->
         <record id="tarea_modelo_datos" model="gestion.tarea">
             <field name="name">Definir modelo de tareas y permisos</field>
+            <field name="responsable_id" ref="base.partner_admin"/>
             <field name="prioridad">alta</field>
             <field name="fecha_limite">2026-12-10</field>
             <field name="horas_estimadas">4.0</field>
@@ -20,6 +21,7 @@
         </record>
         <record id="tarea_vistas_kanban" model="gestion.tarea">
             <field name="name">Configurar vista kanban y filtros</field>
+            <field name="responsable_id" ref="base.partner_admin"/>
             <field name="prioridad">media</field>
             <field name="fecha_limite">2026-12-12</field>
             <field name="horas_estimadas">3.0</field>
@@ -27,6 +29,7 @@
         </record>
         <record id="tarea_pruebas_equipo" model="gestion.tarea">
             <field name="name">Revisar entrega con el equipo</field>
+            <field name="responsable_id" ref="base.partner_admin"/>
             <field name="prioridad">baja</field>
             <field name="fecha_limite">2026-12-15</field>
             <field name="horas_estimadas">2.0</field>
